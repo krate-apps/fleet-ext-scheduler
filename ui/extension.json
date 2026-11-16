@@ -41,7 +41,7 @@
         }
       ],
       "loadMethod": "ext.scheduler.get",
-      "description": "Build weekly bandwidth windows above, then enable and Save."
+      "description": "Enable the scheduler, build weekly bandwidth windows below, then Apply."
     }
   ]
 }
