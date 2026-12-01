@@ -1,47 +1,47 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.scheduler",
   "pages": [
     {
       "id": "schedule",
-      "title": "Bandwidth Schedule",
+      "title": "pages.schedule.title",
       "route": "/ext/org.fleet.scheduler/schedule"
     }
   ],
   "actions": [
     {
       "id": "apply-now",
-      "label": "Apply now",
+      "label": "actions.apply-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "show-status",
-      "label": "Show status",
+      "label": "actions.show-status.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "scheduler-settings",
-      "title": "Scheduler",
+      "title": "panels.scheduler-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "schedule-enable",
-      "title": "Schedule",
+      "title": "forms.schedule-enable.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.schedule-enable.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.schedule-enable.fields.enabled.help"
         }
       ],
       "loadMethod": "ext.scheduler.get",
-      "description": "Enable the scheduler, build weekly bandwidth windows below, then Apply."
+      "description": "forms.schedule-enable.description"
     }
   ]
 }

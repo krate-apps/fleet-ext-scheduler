@@ -1,0 +1,10 @@
+{
+  "actions.apply-now.label": "Apply now",
+  "actions.show-status.label": "Show status",
+  "forms.schedule-enable.description": "Enable the scheduler, build weekly bandwidth windows below, then Apply.",
+  "forms.schedule-enable.fields.enabled.help": "Master switch for this worker.",
+  "forms.schedule-enable.fields.enabled.label": "Enabled",
+  "forms.schedule-enable.title": "Schedule",
+  "pages.schedule.title": "Bandwidth Schedule",
+  "panels.scheduler-settings.title": "Scheduler"
+}

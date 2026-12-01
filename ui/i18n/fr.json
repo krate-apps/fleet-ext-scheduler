@@ -1,0 +1,10 @@
+{
+  "actions.apply-now.label": "Appliquer now",
+  "actions.show-status.label": "Afficher l’état",
+  "forms.schedule-enable.description": "Enable the scheduler, build weekly bandwidth windows below, then Appliquer.",
+  "forms.schedule-enable.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.schedule-enable.fields.enabled.label": "Activé",
+  "forms.schedule-enable.title": "Planning",
+  "pages.schedule.title": "Bande passante Schedule",
+  "panels.scheduler-settings.title": "Planificateur"
+}
